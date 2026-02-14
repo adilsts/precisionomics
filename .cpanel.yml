@@ -1,6 +1,6 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/pakdemy/precisionomics.pakdemy.com/
+    - export DEPLOYPATH=/home3/pakdemy/po.pakdemy.com/
     - /bin/cp * $DEPLOYPATHgit
    
